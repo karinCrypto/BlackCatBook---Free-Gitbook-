@@ -1,3 +1,5 @@
+import RequireAuth from '@/components/auth/RequireAuth'
+
 export default function AppLayout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>
+  return <RequireAuth>{children}</RequireAuth>
 }
